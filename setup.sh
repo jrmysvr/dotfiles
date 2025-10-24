@@ -115,6 +115,11 @@ nix() {
 }
 # Chrome
 
+# uv
+uv() {
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+}
+
 #------------------------
 # Link .dotfiles
 #------------------------
