@@ -176,8 +176,7 @@ vim_setup() {
     cd $dotfilesDir/.vim/bundle
     git clone git://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
     vim +PluginInstall +qall
-
-    sudo apt install neovim
+    nvim +PluginInstall +qall
 }
 
 #------------------------------------
